@@ -1,0 +1,32 @@
+import '../physics/shim-dom';
+import { initPhysics } from '../../src/physics/world';
+import { getBuiltTrack } from '../../src/game/session';
+import { specWithSetup } from '../../src/game/setups';
+import { recommendedSetup } from '../../src/physics/setup';
+import { BASE_CAR } from '../../src/data/carSpec';
+import { getTrackData } from '../../src/tracks/registry';
+import { GhostRun } from '../../src/ai/training/ghostRun';
+import { GA } from '../../src/ai/training/ga';
+import { genomeLayout } from '../../src/ai/genome';
+import { simulateLap } from '../../src/ai/sim';
+await initPhysics();
+const id = 'lazurit', t = getBuiltTrack(id), spec = specWithSetup(BASE_CAR, recommendedSetup(getTrackData(id)), t);
+const L = genomeLayout(t);
+console.log('corners', L.corners.length, 'straights', L.straights.length, 'genes', L.size, 'sectorS', t.sectorS, 'len', t.length);
+const ref = simulateLap(t, spec, 1);
+console.log('simulateLap neutral', ref.time.toFixed(3), ref.sectors.map(x=>x.toFixed(3)).join(' '), ref.valid);
+const N = +(process.argv[2] ?? 100);
+const ga = new GA(L, { bots: N, seed: 1 });
+for (let gen = 0; gen < +(process.argv[3] ?? 1); gen++) {
+  const t0 = Date.now();
+  const run = new GhostRun(t, spec, 1, ga.pop);
+  let steps = 0;
+  while (!run.step()) steps++;
+  const ms = Date.now() - t0;
+  const rs = run.results(); run.free();
+  console.log('gen', gen, 'neutral bot', rs[0].lap.toFixed(3), rs[0].sectors.map(x=>x.toFixed(3)).join(' '), 'clean', rs[0].clean);
+  const st = ga.evolve(rs);
+  console.log(`  sim ${run.time.toFixed(1)} s in ${ms} ms → ${(run.time*1000/ms).toFixed(2)}× realtime; best ${st.best.toFixed(3)} bestClean ${st.bestClean.toFixed(3)} avg ${st.avg.toFixed(3)} clean ${st.clean} dnf ${st.dnf}`);
+  const tl = rs.reduce((a,r)=>a+r.trackLimits,0), w = rs.reduce((a,r)=>a+r.walls,0), sp = rs.reduce((a,r)=>a+r.spins,0);
+  console.log('  incidents tl', tl, 'walls', w, 'spins', sp);
+}
