@@ -1,0 +1,1 @@
+PASS: phone-menu, phone-setup, phone-settings, phone-garage, covered studio render stopped/resumed, phone-create, phone-lobby, tablet-lobby, portrait-lobby, keyboard-sized viewport, phone-pause, phone-results, phone-race-settings, desktop-menu ; numeric codes, actual UI create0047, missing-room error, touch targets, no page errors.

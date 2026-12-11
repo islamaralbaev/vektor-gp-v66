@@ -1,0 +1,92 @@
+=== physics
+Hammasi OK
+=== physics-v2
+Hammasi OK
+=== stability-physics
+REAR-BIAS LIMIT { spun: true, betaDeg: 88.87 }
+FIXED TICKS 30/60/144 FPS: identical pose and velocity
+=== physicslevel-laps
+lazurit        82.779  82.954 (0.21 %)  83.174 (0.48 %)  82.568 (-0.25 %)
+chimgan        79.291  79.396 (0.13 %)  79.453 (0.20 %)  79.390 (0.13 %)
+neonbay        83.717  83.818 (0.12 %)  83.909 (0.23 %)  83.880 (0.19 %)
+marina_bay     113.960  114.367 (0.36 %)  114.716 (0.66 %)  113.684 (-0.24 %)
+moonlit_2026   108.957  109.097 (0.13 %)  109.436 (0.44 %)  109.336 (0.35 %)
+greenwood      79.194  79.280 (0.11 %)  79.339 (0.18 %)  79.340 (0.18 %)
+shamolgoh      64.777  64.831 (0.08 %)  64.873 (0.15 %)  64.807 (0.05 %)
+chorsu         80.079  80.327 (0.31 %)  80.459 (0.47 %)  80.109 (0.04 %)
+chorsu_v2      90.540  90.674 (0.15 %)  90.821 (0.31 %)  90.600 (0.07 %)
+=== ai
+Hammasi OK
+=== race
+Hammasi OK
+=== session
+Hammasi OK
+=== start
+Hammasi OK
+=== pit
+Hammasi OK
+=== controls
+Hammasi OK
+=== collision
+=== boundary
+=== tyres
+Hammasi OK
+=== simid
+FINGERPRINT 1704439578
+FINGERPRINT2 138555784
+=== trailbrake
+=== arcade ===  A: trail braking, player assists
+  sekin shpilka ~80  120 km/h g5 ↓4: rear slip max 1.28°, β max 8.79°, yaw 0.505, rear grip kept (braking) 0.92, (trail) 0.92, ABS 60 fr, lockR 0, eng.brake 612 N
+  o‘rta ~150         220 km/h g8 ↓7: rear slip max 2.72°, β max 2.33°, yaw 0.736, rear grip kept (braking) 0.92, (trail) 0.92, ABS 64 fr, lockR 0, eng.brake 635 N
+  tez ~220           290 km/h g8 ↓3: rear slip max 3.13°, β max 1.83°, yaw 0.549, rear grip kept (braking) 0.92, (trail) 0.92, ABS 20 fr, lockR 0, eng.brake 482 N
+  [yordamsiz] sekin shpilka ~80  rear slip 1.45°, β 7.48°, lockR 0.73
+  [yordamsiz] o‘rta ~150         rear slip 3.21°, β 1.75°, lockR 0.6
+  [yordamsiz] tez ~220           rear slip 3.1°, β 1.82°, lockR 0.45
+  B: orqaga tortilgan tormoz, yordamsiz, to‘liq tormoz + rul: 52%/150/0.6:4.51  52%/150/1:7.15  52%/220/0.6:3.01  52%/220/1:5.37  52%/290/0.6:3.03  52%/290/1:3.1  50%/150/0.6:4.59  50%/150/1:7.29  50%/220/0.6:3.05  50%/220/1:5.36  50%/290/0.6:3.27  50%/290/1:3.33
+  C: lazurit: 5 aylana [91.42,91.411,91.448,91.436,91.492], aylanib ketish 0, β max 4.6°
+  C: chorsu: 5 aylana [87.723,86.453,86.924,86.994,87.009], aylanib ketish 0, β max 5.7°
+=== mid ===  A: trail braking, player assists
+  sekin shpilka ~80  120 km/h g5 ↓4: rear slip max 1.54°, β max 8.73°, yaw 0.502, rear grip kept (braking) 0.86, (trail) 0.86, ABS 59 fr, lockR 0, eng.brake 1002 N
+  o‘rta ~150         220 km/h g8 ↓7: rear slip max 2.88°, β max 2.53°, yaw 0.754, rear grip kept (braking) 0.86, (trail) 0.86, ABS 58 fr, lockR 0, eng.brake 1010 N
+  tez ~220           290 km/h g8 ↓3: rear slip max 3.6°, β max 2.19°, yaw 0.607, rear grip kept (braking) 0.86, (trail) 0.86, ABS 21 fr, lockR 0, eng.brake 732 N
+  [yordamsiz] sekin shpilka ~80  rear slip 3.33°, β 7.11°, lockR 0.87
+  [yordamsiz] o‘rta ~150         rear slip 3.49°, β 2.55°, lockR 0.88
+  [yordamsiz] tez ~220           rear slip 3.77°, β 2.35°, lockR 0.79
+  B: orqaga tortilgan tormoz, yordamsiz, to‘liq tormoz + rul: 52%/150/0.6:6.82  52%/150/1:6.74  52%/220/0.6:7.64  52%/220/1:8.11  52%/290/0.6:6.75  52%/290/1:SPIN  50%/150/0.6:15.49  50%/150/1:14.04  50%/220/0.6:7.97  50%/220/1:8.46  50%/290/0.6:7.97  50%/290/1:SPIN
+  C: lazurit: 5 aylana [91.601,91.322,91.313,91.259,91.3], aylanib ketish 0, β max 5.1°
+  C: chorsu: 5 aylana [87.285,86.389,87.031,86.922,87.038], aylanib ketish 0, β max 5.8°
+=== sim ===  A: trail braking, player assists
+  sekin shpilka ~80  120 km/h g5 ↓4: rear slip max 3.47°, β max 7.93°, yaw 0.634, rear grip kept (braking) 0.078, (trail) 0.078, ABS 61 fr, lockR 0.53, eng.brake 1561 N
+  o‘rta ~150         220 km/h g8 ↓7: rear slip max 13.81°, β max 5.48°, yaw 1.379, rear grip kept (braking) 0.103, (trail) 0.103, ABS 63 fr, lockR 0.66, eng.brake 1565 N
+  tez ~220           290 km/h g8 ↓7: rear slip max 76.09°, β max 88.37°, yaw 14.846, rear grip kept (braking) 0.128, (trail) 0.128, ABS 25 fr, lockR 0.87, eng.brake 2229 N  AYLANDI
+  [yordamsiz] sekin shpilka ~80  rear slip 1.68°, β 7.74°, lockR 1
+  [yordamsiz] o‘rta ~150         rear slip 73.56°, β 82.81°, lockR 1  AYLANDI
+  [yordamsiz] tez ~220           rear slip 76.41°, β 88.33°, lockR 1  AYLANDI
+  B: orqaga tortilgan tormoz, yordamsiz, to‘liq tormoz + rul: 52%/150/0.6:SPIN  52%/150/1:SPIN  52%/220/0.6:SPIN  52%/220/1:24.32  52%/290/0.6:SPIN  52%/290/1:SPIN  50%/150/0.6:SPIN  50%/150/1:SPIN  50%/220/0.6:SPIN  50%/220/1:SPIN  50%/290/0.6:SPIN  50%/290/1:SPIN
+  C: lazurit: 5 aylana [91.677,91.328,91.465,91.321,91.601], aylanib ketish 0, β max 9.9°
+  C: chorsu: 5 aylana [86.856,86.321,86.325,86.345,86.348], aylanib ketish 0, β max 7.8°
+=== v2 ===  A: trail braking, player assists
+  sekin shpilka ~80  120 km/h g5 ↓4: rear slip max 1.4°, β max 7.86°, yaw 0.545, rear grip kept (braking) 0.384, (trail) 0.403, ABS 61 fr, lockR 0, eng.brake 1137 N
+  o‘rta ~150         220 km/h g8 ↓7: rear slip max 2.52°, β max 2.25°, yaw 0.75, rear grip kept (braking) 0.392, (trail) 0.403, ABS 46 fr, lockR 0, eng.brake 1179 N
+  tez ~220           290 km/h g8 ↓3: rear slip max 3.75°, β max 2.73°, yaw 0.65, rear grip kept (braking) 0.627, (trail) 0.627, ABS 18 fr, lockR 0, eng.brake 859 N
+  [yordamsiz] sekin shpilka ~80  rear slip 13.81°, β 14.99°, lockR 1
+  [yordamsiz] o‘rta ~150         rear slip 5.82°, β 5.83°, lockR 1
+  [yordamsiz] tez ~220           rear slip 4.59°, β 2.96°, lockR 0.96
+  B: orqaga tortilgan tormoz, yordamsiz, to‘liq tormoz + rul: 52%/150/0.6:18.64  52%/150/1:28.58  52%/220/0.6:6.74  52%/220/1:14.39  52%/290/0.6:SPIN  52%/290/1:SPIN  50%/150/0.6:18.63  50%/150/1:28.57  50%/220/0.6:SPIN  50%/220/1:SPIN  50%/290/0.6:SPIN  50%/290/1:SPIN
+  C: lazurit: 5 aylana [90.284,90.159,90.506,90.083,90.236], aylanib ketish 0, β max 3.5°
+  C: chorsu: 5 aylana [86.779,86.395,86.784,86.406,86.468], aylanib ketish 0, β max 5.9°
+=== racecraft v2
+
+Port Lazurit Street Circuit: 20 mashina, 10 aylana, hard, 14.8 daqiqa poyga vaqti
+Quvib o‘tishlar (toza, trekda): 2  {"race":2}
+Mashinalararo to‘qnashuvlar: 0 (aybdor aniq: 0, yonma-yon tegish: 0); dv >= 3 m/s: 0
+Favqulodda holatlar (TTC < 1 s): 3, to‘qnashuvsiz chetlab o‘tildi: 3
+AI qarorlari: {"attempts":438,"passes":0,"aborts":425,"emergencies":212,"escapes":1,"fullBrakes":1,"defends":89}
+Trek chegarasidan chiqish (4 g‘ildirak): 0; spin / recover: 0
+Chiqib ketganlar: 0
+=== lan
+  diff: 'simple'
+}
+
+Node.js v22.23.5
+BATCH DONE

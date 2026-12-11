@@ -1,0 +1,18 @@
+{
+  "apk": {
+    "file": "vektor-gp-v42-lan-android-test.apk",
+    "size": 38815125,
+    "sha256": "38c4a9157bf501fa5ee6ec38ecf85b2ee39646d10cc2c7d3222e2774c9ff3bac",
+    "signing": "Android Debug (different from v41)"
+  },
+  "aab": {
+    "file": "vektor-gp-v42-play-unsigned.aab",
+    "size": 35632271,
+    "sha256": "c1bd31cecc7ab5bfddc4a015f1dc592b4e21f2adeb25bbd451bdbef1054b5000",
+    "signing": "unsigned"
+  },
+  "matchedWebFilesAcrossDistApkAab": 37,
+  "versionCode": 2,
+  "versionName": "1.1",
+  "physicalAndroidInstallTest": false
+}

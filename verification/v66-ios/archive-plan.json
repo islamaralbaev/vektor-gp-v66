@@ -1,0 +1,19 @@
+{
+  "executable": "xcodebuild",
+  "args": [
+    "-project",
+    "/workspace/scratch/0d7d7e6e57fe/ios-v66-work/vektor-gp-v65/ios/App/App.xcodeproj",
+    "-scheme",
+    "App",
+    "-derivedDataPath",
+    "/workspace/scratch/0d7d7e6e57fe/ios-v66-work/vektor-gp-v65/build-ios/DerivedData",
+    "-configuration",
+    "Release",
+    "-destination",
+    "generic/platform=iOS",
+    "-archivePath",
+    "/workspace/scratch/0d7d7e6e57fe/ios-v66-work/vektor-gp-v65/build-ios/VektorGP.xcarchive",
+    "CODE_SIGNING_ALLOWED=NO",
+    "archive"
+  ]
+}

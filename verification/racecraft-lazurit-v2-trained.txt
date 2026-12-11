@@ -1,0 +1,9 @@
+trained genome: Port Lazurit Street Circuit 80.238 (48 gen)
+
+Port Lazurit Street Circuit: 20 mashina, 10 aylana, hard, 14.5 daqiqa poyga vaqti
+Quvib o‘tishlar (toza, trekda): 20  {"race":20}
+Mashinalararo to‘qnashuvlar: 0 (aybdor aniq: 0, yonma-yon tegish: 0); dv >= 3 m/s: 0
+Favqulodda holatlar (TTC < 1 s): 5, to‘qnashuvsiz chetlab o‘tildi: 5
+AI qarorlari: {"attempts":379,"passes":0,"aborts":365,"emergencies":211,"escapes":20,"fullBrakes":0,"defends":20}
+Trek chegarasidan chiqish (4 g‘ildirak): 0; spin / recover: 0
+Chiqib ketganlar: 0

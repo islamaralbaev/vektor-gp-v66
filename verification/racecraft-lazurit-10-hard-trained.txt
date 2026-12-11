@@ -1,0 +1,10 @@
+trained genome: Port Lazurit Street Circuit 80.092 (122 gen)
+
+Port Lazurit Street Circuit: 20 mashina, 10 aylana, hard, 14.5 daqiqa poyga vaqti
+Quvib o‘tishlar (toza, trekda): 16  {"race":16}
+Mashinalararo to‘qnashuvlar: 1 (aybdor aniq: 1, yonma-yon tegish: 0); dv >= 3 m/s: 0
+Favqulodda holatlar (TTC < 1 s): 1, to‘qnashuvsiz chetlab o‘tildi: 1
+AI qarorlari: {"attempts":320,"passes":0,"aborts":309,"emergencies":239,"escapes":19,"fullBrakes":2,"defends":30}
+Trek chegarasidan chiqish (4 g‘ildirak): 0; spin / recover: 0
+Chiqib ketganlar: 0
+      33.0 s  aylana 1  s 543 m  front  Rustam Qosimov ↔ Doniyor Murodov  dv 1.9  aybdor: Rustam Qosimov

@@ -1,0 +1,44 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm.
+
+> vektor-gp@0.1.0 test:session
+> node scripts/physics/build-node.mjs scripts/physics/session-test.ts scripts/physics/.work/session-test.mjs && node scripts/physics/.work/session-test.mjs
+
+OK   practice starts in the garage (phase garage, menu true)
+OK   car on stands with tyre blankets
+OK   session clock runs in the garage (3.0 s)
+OK   garage: tyres changed (soft fitted)
+OK   drove out of the garage into the pit lane
+OK   out-lap ERS mode: OFF
+OK   pit limiter on in the lane
+OK   pit lane speed ≤ 80 km/h (max 45.0)
+OK   on track: no tyre change (fitTyres refused)
+OK   stopped in the pit box → pushed back into the garage
+
+  #  time        S1      S2      S3      tyre    kind   valid
+  1  —                                     soft    out    true
+  2  1:19.934    26.533  24.026  29.375    soft    hot    true
+  3  1:19.855    26.323  24.078  29.453    soft    hot    true
+  4  1:25.152    26.406  24.126  34.620    soft    in     true
+OK   2 hot laps
+OK   in-lap kept in the list
+OK   best lap kept: 1:19.855
+
+shallow (8°, 160 km/h): impact scrape, 3.1 G, dv 3.0 m/s, angle 2°, corner FL; speed 158 → 145 km/h
+  front wing L 7% · R 0% | rear wing 0% | floor 0% | suspension FL 6% · FR 0% · RL 0% · RR 0% | punctures — | wheels lost — | PU 0% | retired false
+  effects: downforce F ×0.98 R ×1.00, steering offset 0.12°, grip 0.98 1.00 1.00 1.00, power ×1.00
+OK   shallow (8°, 160 km/h): impact registered
+
+medium (30°, 120 km/h): impact medium, 15.0 G, dv 14.7 m/s, angle 30°, corner FL; speed 119 → 77 km/h
+  front wing L 100% · R 0% | rear wing 0% | floor 20% | suspension FL 58% · FR 0% · RL 0% · RR 0% | punctures — | wheels lost — | PU 0% | retired false
+  effects: downforce F ×0.74 R ×0.96, steering offset 1.16°, grip 0.80 1.00 1.00 1.00, power ×1.00
+OK   medium (30°, 120 km/h): impact registered
+
+heavy (75°, 200 km/h): impact heavy, 62.8 G, dv 61.6 m/s, angle 75°, corner FL; speed 202 → 47 km/h
+  front wing L 100% · R 85% | rear wing 0% | floor 65% | suspension FL 100% · FR 48% · RL 0% · RR 0% | punctures FL | wheels lost FL | PU 100% | retired true
+  effects: downforce F ×0.49 R ×0.87, steering offset 1.05°, grip 0.05 0.83 1.00 1.00, power ×1.00
+OK   heavy (75°, 200 km/h): impact registered
+OK   race: stopped at the pit box (service)
+OK   race pit stop fitted the planned tyres (hard), stop 2.6 s
+  race with 20 cars: 7129 ticks, 0.74 ms per tick (simulation only)
+
+Hammasi OK

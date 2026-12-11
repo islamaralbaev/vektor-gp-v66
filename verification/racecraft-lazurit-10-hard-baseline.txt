@@ -1,0 +1,8 @@
+
+Port Lazurit Street Circuit: 20 mashina, 10 aylana, hard, 14.9 daqiqa poyga vaqti
+Quvib o‘tishlar (toza, trekda): 3  {"race":3}
+Mashinalararo to‘qnashuvlar: 0 (aybdor aniq: 0, yonma-yon tegish: 0); dv >= 3 m/s: 0
+Favqulodda holatlar (TTC < 1 s): 2, to‘qnashuvsiz chetlab o‘tildi: 2
+AI qarorlari: {"attempts":380,"passes":0,"aborts":367,"emergencies":227,"escapes":10,"fullBrakes":1,"defends":47}
+Trek chegarasidan chiqish (4 g‘ildirak): 0; spin / recover: 0
+Chiqib ketganlar: 0

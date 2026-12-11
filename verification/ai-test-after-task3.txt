@@ -1,0 +1,42 @@
+
+> vektor-gp@0.1.0 test:ai
+> node scripts/physics/build-node.mjs scripts/physics/ai-test.ts scripts/physics/.work/ai-test.mjs && node scripts/physics/.work/ai-test.mjs
+
+
+======== chorsu (chorsu)
+OK   Expert alone 1:21.384 vs target 1:21.400 (-0.02 %, pace calib 0.978, clean lap true)
+race: 20 cars, 6 laps, 0 retired, 29 s
+OK   Dilshod Karimov    race 1:22.787 (laps 81.7 82.3 83.0 83.4 83.6)  alone 1:22.473  → +0.38 %
+OK   Otabek Nazarov     race 1:22.788 (laps 81.7 82.3 83.0 83.4 83.6)  alone 1:22.741  → +0.06 %
+OK   Bekzod Yusupov     race 1:22.808 (laps 81.7 82.3 83.0 83.4 83.6)  alone 1:22.753  → +0.07 %
+OK   Sardor Raximov     race 1:22.825 (laps 81.7 82.4 83.1 83.4 83.6)  alone 1:22.560  → +0.32 %
+OK   Jasur Toshmatov    race 1:22.826 (laps 81.7 82.4 83.1 83.4 83.6)  alone 1:23.308  → -0.58 %
+corner @772 m: min speed ideal 132 km/h, AI 118 km/h; ideal lap 1:16.454 vs AI 1:21.384
+corner @2338 m: min speed ideal 57 km/h, AI 51 km/h; ideal lap 1:16.454 vs AI 1:21.384
+corner @3160 m: min speed ideal 59 km/h, AI 52 km/h; ideal lap 1:16.454 vs AI 1:21.384
+
+======== marina_bay (marina_bay)
+OK   Expert alone 1:55.415 vs target 1:55.400 (0.01 %, pace calib 0.978, clean lap true)
+race: 20 cars, 6 laps, 0 retired, 68 s
+OK   Sardor Raximov     race 1:55.540 (laps 114.9 115.2 115.5 115.9 116.2)  alone 1:56.029  → -0.42 %
+OK   Dilshod Karimov    race 1:57.522 (laps 116.9 117.2 117.5 117.9 118.2)  alone 1:56.503  → +0.87 %
+OK   Otabek Nazarov     race 1:57.536 (laps 116.9 117.2 117.5 117.9 118.2)  alone 1:56.841  → +0.59 %
+OK   Bekzod Yusupov     race 1:57.545 (laps 116.9 117.2 117.5 117.9 118.2)  alone 1:56.243  → +1.12 %
+OK   Javohir Ergashev   race 1:57.548 (laps 117.0 117.2 117.5 117.9 118.2)  alone 1:56.658  → +0.76 %
+corner @146 m: min speed ideal 74 km/h, AI 67 km/h; ideal lap 1:49.809 vs AI 1:55.415
+corner @1520 m: min speed ideal 47 km/h, AI 42 km/h; ideal lap 1:49.809 vs AI 1:55.415
+corner @3315 m: min speed ideal 50 km/h, AI 46 km/h; ideal lap 1:49.809 vs AI 1:55.415
+
+======== chimgan (chimgan)
+OK   Expert alone 1:20.983 vs target 1:20.900 (0.10 %, pace calib 0.975, clean lap true)
+race: 20 cars, 6 laps, 0 retired, 9 s
+OK   Jasur Toshmatov    race 1:23.753 (laps 81.7 83.5 84.2 84.6 84.8)  alone 1:24.276  → -0.62 %
+OK   Sardor Raximov     race 1:23.755 (laps 81.7 83.5 84.2 84.6 84.8)  alone 1:23.940  → -0.22 %
+OK   Bekzod Yusupov     race 1:23.833 (laps 81.8 83.6 84.3 84.6 84.8)  alone 1:24.178  → -0.41 %
+OK   Otabek Nazarov     race 1:23.839 (laps 81.9 83.6 84.3 84.6 84.8)  alone 1:23.980  → -0.17 %
+OK   Dilshod Karimov    race 1:23.885 (laps 81.9 83.8 84.3 84.6 84.8)  alone 1:23.687  → +0.24 %
+corner @568 m: min speed ideal 155 km/h, AI 141 km/h; ideal lap 1:14.770 vs AI 1:20.983
+corner @1272 m: min speed ideal 196 km/h, AI 174 km/h; ideal lap 1:14.770 vs AI 1:20.983
+corner @4437 m: min speed ideal 134 km/h, AI 120 km/h; ideal lap 1:14.770 vs AI 1:20.983
+
+Hammasi OK

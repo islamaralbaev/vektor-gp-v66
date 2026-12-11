@@ -1,0 +1,10 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm.
+
+> vektor-gp@0.1.0 test:lan
+> node scripts/net/rooms-test.mjs && node scripts/net/lan-test.mjs && node scripts/net/interpolation-test.mjs && node scripts/net/race-test.mjs
+
+PASS: 4-digit validation, 0047/0000, atomic duplicate requests, reuse, missing/full/started errors, server settings/time/grid capacity, AI 0/max/rebalance, host authority, 26s slow load, reconnect seat, hash mismatch, common start/grid/results, abort/replay/host migration.
+PASS: Android LAN-IP requirement, default/custom ports, secure URL, invalid address rejection.
+PASS: production HTTP/custom port, stale-address override, room create/join, custom track reset, ready/load/start clocks, bidirectional car relay, failed-first-retry recovery, host migration, disconnect cancellation.
+PASS: reverse lap-wrap interpolation, yaw wrap, departed-car collider cleanup.
+PASS: host-only AI snapshots, full checkpoint lap for two humans + AI, shared classified finish/results, no validation flags; background heartbeat expiry, stale session cleanup and explicit empty reconnect (accelerated server clock; synthetic movement).

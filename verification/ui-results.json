@@ -1,0 +1,196 @@
+{
+  "checks": [
+    {
+      "name": "phone-menu",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 844,
+        "height": 390,
+        "scrollWidth": 844,
+        "clientWidth": 844
+      }
+    },
+    {
+      "name": "phone-setup",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "bounds": {
+        "x": 12,
+        "y": 12,
+        "width": 820,
+        "height": 366,
+        "scrollWidth": 820,
+        "clientWidth": 820
+      }
+    },
+    {
+      "name": "phone-settings",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "bounds": {
+        "x": 62,
+        "y": 12,
+        "width": 720,
+        "height": 366,
+        "scrollWidth": 720,
+        "clientWidth": 720
+      }
+    },
+    {
+      "name": "phone-garage",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 844,
+        "height": 390,
+        "scrollWidth": 844,
+        "clientWidth": 844
+      }
+    },
+    {
+      "name": "covered studio render stopped/resumed",
+      "frameloop": "never → always"
+    },
+    {
+      "name": "phone-create",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 844,
+        "height": 390,
+        "scrollWidth": 844,
+        "clientWidth": 844
+      }
+    },
+    {
+      "name": "phone-lobby",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 844,
+        "height": 390,
+        "scrollWidth": 844,
+        "clientWidth": 844
+      }
+    },
+    {
+      "name": "tablet-lobby",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 1024,
+        "height": 768,
+        "scrollWidth": 1024,
+        "clientWidth": 1024
+      }
+    },
+    {
+      "name": "portrait-lobby",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 844,
+        "scrollWidth": 390,
+        "clientWidth": 390
+      }
+    },
+    {
+      "name": "keyboard-sized viewport",
+      "inputMode": "numeric",
+      "submitReachable": true,
+      "physicalKeyboardTest": false
+    },
+    {
+      "name": "phone-pause",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "bounds": {
+        "x": 212,
+        "y": 12,
+        "width": 420,
+        "height": 366,
+        "scrollWidth": 420,
+        "clientWidth": 420
+      }
+    },
+    {
+      "name": "phone-results",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "bounds": {
+        "x": 12,
+        "y": 12,
+        "width": 820,
+        "height": 366,
+        "scrollWidth": 820,
+        "clientWidth": 820
+      }
+    },
+    {
+      "name": "phone-race-settings",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "bounds": {
+        "x": 12,
+        "y": 12,
+        "width": 820,
+        "height": 366,
+        "scrollWidth": 820,
+        "clientWidth": 820
+      }
+    },
+    {
+      "name": "desktop-menu",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 900,
+        "scrollWidth": 1440,
+        "clientWidth": 1440
+      }
+    }
+  ],
+  "pageErrors": [],
+  "renderer": "headless software WebGL; not an Android device or FPS benchmark"
+}
