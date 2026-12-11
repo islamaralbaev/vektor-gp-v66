@@ -1,0 +1,14 @@
+import { build } from 'esbuild';
+import assert from 'node:assert/strict';
+import * as THREE from 'three';
+await build({entryPoints:['src/game/prewarm.ts'],outfile:'scripts/regression/.mirrors-test.mjs',bundle:true,platform:'node',format:'esm',packages:'external'});
+const {drawEverything,warmPasses}=await import('./.mirrors-test.mjs');
+const rt=new THREE.WebGLRenderTarget(16,16), scene=new THREE.Scene(),camera=new THREE.PerspectiveCamera();
+const mirror=new THREE.Mesh(new THREE.PlaneGeometry(),new THREE.MeshBasicMaterial({map:rt.texture}));
+const hidden=new THREE.Mesh(new THREE.BoxGeometry(),new THREE.MeshBasicMaterial());hidden.visible=false;scene.add(mirror,hidden);
+let target=null,passes=0,fail=false;
+const gl={shadowMap:{},getRenderTarget:()=>target,setRenderTarget:t=>target=t,initTexture(){},render(){if(target===rt){assert.equal(mirror.visible,false,'no framebuffer feedback');passes++;if(fail)throw Error('test failure')}}};
+warmPasses.add({target:rt});
+drawEverything(gl,scene,camera);assert.equal(passes,1);assert(mirror.visible);assert.equal(hidden.visible,false);assert.equal(target,null);
+fail=true;assert.throws(()=>drawEverything(gl,scene,camera));assert(mirror.visible);assert.equal(hidden.visible,false);assert.equal(target,null);
+console.log('PASS: mirror pre-warm avoids texture feedback and restores state on render error.');
