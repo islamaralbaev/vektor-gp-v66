@@ -1,0 +1,26 @@
+node_modules
+dist
+dist-single
+*.log
+scripts/*/.work/
+
+# Android signing keys (never commit)
+*.jks
+*.keystore
+
+# local check bundles
+*.zip
+.work-t2/
+android-shell/build/
+
+# iOS generated build state and signing files
+build-ios/
+ios/App/App/public/
+ios/App/App/capacitor.config.json
+ios/App/App/config.xml
+ios/**/xcuserdata/
+ios/**/.build/
+*.p12
+*.mobileprovision
+# Existing light-shell signing credentials stay local.
+android-shell/keys/*.pem
