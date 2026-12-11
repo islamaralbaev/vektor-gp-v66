@@ -1,0 +1,54 @@
+{
+  "checks": [
+    {
+      "name": "landscape menu",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      }
+    },
+    {
+      "name": "Denied motion permission selects buttons; error is visible"
+    },
+    {
+      "name": "Granted motion permission enables tilt, requested from a tap"
+    },
+    {
+      "name": "phone controls dialog",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      }
+    },
+    {
+      "name": "notch inset emulation",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      }
+    },
+    {
+      "name": "iPad-size settings",
+      "viewport": {
+        "width": 1194,
+        "height": 834
+      }
+    },
+    {
+      "name": "iPad-size multiplayer",
+      "viewport": {
+        "width": 1194,
+        "height": 834
+      }
+    },
+    {
+      "name": "keyboard-size viewport",
+      "viewport": {
+        "width": 844,
+        "height": 240
+      }
+    }
+  ],
+  "pageErrors": [],
+  "engine": "Chromium software WebGL with iPhone UA and permission stubs; not real iOS/WebKit"
+}

@@ -1,0 +1,80 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm.
+
+> vektor-gp@0.1.0 test:stability-physics
+> esbuild scripts/physics/vehicle-stability.ts --bundle --platform=node --format=esm --packages=external --outfile=scripts/physics/.work/vehicle-stability.mjs --log-level=error && node scripts/physics/.work/vehicle-stability.mjs
+
+STOP {
+  kmh: 50,
+  abs: true,
+  rapier: true,
+  metres: 3.322,
+  yaw: 0,
+  lateral: 2.0344238497478758e-16,
+  forceDelta: 0,
+  frontLoadGain: 1551
+}
+STOP {
+  kmh: 50,
+  abs: false,
+  rapier: false,
+  metres: 3.709,
+  yaw: 0,
+  lateral: 2.2711201517632776e-16,
+  forceDelta: 0,
+  frontLoadGain: 1392
+}
+STOP {
+  kmh: 100,
+  abs: true,
+  rapier: true,
+  metres: 12.566,
+  yaw: 0,
+  lateral: 7.695512966184829e-16,
+  forceDelta: 0,
+  frontLoadGain: 1580
+}
+STOP {
+  kmh: 100,
+  abs: false,
+  rapier: false,
+  metres: 14.081,
+  yaw: 0,
+  lateral: 8.62241694178407e-16,
+  forceDelta: 0,
+  frontLoadGain: 1421
+}
+STOP {
+  kmh: 200,
+  abs: true,
+  rapier: true,
+  metres: 41.736,
+  yaw: 0,
+  lateral: 2.55556912911732e-15,
+  forceDelta: 0,
+  frontLoadGain: 1807
+}
+STOP {
+  kmh: 200,
+  abs: false,
+  rapier: false,
+  metres: 44.904,
+  yaw: 0,
+  lateral: 2.7495645609909643e-15,
+  forceDelta: 0,
+  frontLoadGain: 1776
+}
+PARKED -1 [ -17.941, -19.234, -0.25, 0.25 ]
+PARKED 1 [ 19.234, 17.941, -0.25, 0.25 ]
+ACKERMANN 100 12.631 11.459
+ACKERMANN 0 11.459 11.459
+ACKERMANN -75 10.581 11.459
+TURN 45 0.25 0 { yaw: 0.2732, betaDeg: 1.32, rearSlipDeg: 1.18 }
+TURN 200 0.12 0 { yaw: 0.1787, betaDeg: 0.96, rearSlipDeg: 1.49 }
+TURN 150 0.12 0.25 { yaw: 0.2019, betaDeg: 0.92, rearSlipDeg: 1.68 }
+TURN 150 0.12 0.85 { yaw: 0.1885, betaDeg: 2.3, rearSlipDeg: 4.47 }
+TURN 200 0.3 1 { yaw: 0.4268, betaDeg: 4.29, rearSlipDeg: 4.65 }
+ROTATING BRAKE { drivingTyres: 0, forces: [ 2790, -2790, 2020, -2020 ] }
+REVERSE BRAKE [ -0.977, -0.977, -0.103, -0.103 ]
+SIDEWAYS BRAKE { reverse: false, u: 0, v: 0 }
+REAR-BIAS LIMIT { spun: true, betaDeg: 89.01 }
+FIXED TICKS 30/60/144 FPS: identical pose and velocity

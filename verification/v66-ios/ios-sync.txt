@@ -1,0 +1,14 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+✔ Copying web assets from dist to ios/App/App/public in 21.33ms
+✔ Creating capacitor.config.json in ios/App/App in 582.35μs
+✔ copy ios in 53.59ms
+✔ Updating iOS plugins in 6.15ms
+[info] All Capacitor plugins have a Package.swift file and will be included in Package.swift
+[info] Writing Package.swift
+[info] Found 4 Capacitor plugins for ios:
+       @capacitor-community/keep-awake@8.0.1
+       @capacitor/app@8.1.2
+       @capacitor/haptics@8.0.2
+       @capacitor/splash-screen@8.0.2
+✔ update ios in 38.64ms
+[info] Sync finished in 0.127s

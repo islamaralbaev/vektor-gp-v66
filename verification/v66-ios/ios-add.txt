@@ -1,0 +1,18 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+✔ Adding native Xcode project in ios in 18.36ms
+✔ add in 18.84ms
+✔ Copying web assets from dist to ios/App/App/public in 13.44ms
+✔ Creating capacitor.config.json in ios/App/App in 336.13μs
+✔ copy ios in 40.50ms
+✔ Updating iOS plugins in 4.21ms
+[info] All Capacitor plugins have a Package.swift file and will be included in Package.swift
+[info] Writing Package.swift
+[info] Found 4 Capacitor plugins for ios:
+       @capacitor-community/keep-awake@8.0.1
+       @capacitor/app@8.1.2
+       @capacitor/haptics@8.0.2
+       @capacitor/splash-screen@8.0.2
+✔ update ios in 26.48ms
+[success] ios platform added!
+Follow the Developer Workflow guide to get building:
+https://capacitorjs.com/docs/basics/workflow

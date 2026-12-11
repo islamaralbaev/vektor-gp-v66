@@ -1,0 +1,10 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> vektor-gp@0.1.0 test:ios
+> node scripts/ios/test.mjs
+
+PASS: pinned iOS runtime, SPM plugins, offline config, signed/unsigned command plans, motion grant/denial/unsupported handling.
+PASS: ios app lifecycle, background audio/pause, foreground wake lock, exit/back API guards (mocked bridges).
+PASS: android app lifecycle, background audio/pause, foreground wake lock, exit/back API guards (mocked bridges).
+PASS: iOS plist, landscape, LAN-only ATS, permission text, scene controller, privacy resource, icons, bundle/build metadata (structural; Xcode not run).
+PASS: 46 web files match the iOS copy byte for byte.

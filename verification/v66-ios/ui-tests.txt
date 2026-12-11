@@ -1,0 +1,1 @@
+PASS: landscape menu; Denied motion permission selects buttons; error is visible; Granted motion permission enables tilt, requested from a tap; phone controls dialog; notch inset emulation; iPad-size settings; iPad-size multiplayer; keyboard-size viewport

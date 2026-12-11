@@ -1,0 +1,1 @@
+iOS native build uchun macOS va Xcode 26+ kerak. Windows/Linux’da npm run ios:sync bilan loyiha tayyorlanadi.

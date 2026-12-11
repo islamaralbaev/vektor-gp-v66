@@ -1,0 +1,25 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> vektor-gp@0.1.0 test:controls
+> node scripts/physics/build-node.mjs scripts/physics/controls-test.ts scripts/physics/.work/controls-test.mjs && node scripts/physics/.work/controls-test.mjs
+
+OK   tilt: inside the dead zone → 0
+OK   tilt: phone turned right 40° → full right (−1)
+OK   tilt: 17° left → half lock (0.50)
+OK   tilt: higher sensitivity → more lock for the same angle
+OK   tilt: calibrated centre
+OK   gamepad: triggers → analogue throttle / brake
+OK   gamepad: left stick left → steer left (0.55)
+OK   gamepad: A → AERO, Y → camera (wing, camera)
+OK   gamepad: a held button fires once
+OK   gamepad: disconnected → released
+OK   device tier: phones → Medium / Low by GPU and memory
+OK   device tier: desktop → Medium
+OK   chorsu: assists drive full laps: 1:23.800, 1:23.815
+OK   chorsu: wall contacts 0, braking 25 s of the laps
+OK   greenwood: assists drive full laps: 1:20.806, 1:20.785
+OK   greenwood: wall contacts 0, braking 22 s of the laps
+OK   moonlit_2026: assists drive full laps: 1:52.702, 1:52.392
+OK   moonlit_2026: wall contacts 0, braking 50 s of the laps
+
+Hammasi OK
