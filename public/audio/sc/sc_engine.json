@@ -1,0 +1,52 @@
+{
+ "source": "safety_car_onboard_zandvoort_2021.m4a",
+ "sampleRate": 32000,
+ "loops": [
+  {
+   "file": "sc_on_low.ogg",
+   "kind": "on",
+   "rpm": 3750,
+   "from_s": 48.5,
+   "db": -24.4,
+   "bytes": 14394
+  },
+  {
+   "file": "sc_on_mid.ogg",
+   "kind": "on",
+   "rpm": 3926,
+   "from_s": 38.35,
+   "db": -24.7,
+   "bytes": 14612
+  },
+  {
+   "file": "sc_on_high.ogg",
+   "kind": "on",
+   "rpm": 6270,
+   "from_s": 118.3,
+   "db": -22.7,
+   "bytes": 16372
+  },
+  {
+   "file": "sc_off.ogg",
+   "kind": "off",
+   "rpm": 4102,
+   "from_s": 12.65,
+   "db": -35.1,
+   "bytes": 9545
+  },
+  {
+   "file": "sc_idle.ogg",
+   "kind": "idle",
+   "rpm": 3398,
+   "from_s": 124.9,
+   "db": -35.6,
+   "bytes": 8969
+  }
+ ],
+ "shift": {
+  "file": "sc_shift.ogg",
+  "from_s": 120.75,
+  "bytes": 8119
+ },
+ "totalBytes": 72011
+}
