@@ -1,0 +1,76 @@
+# Vektor GP — Codemagic iOS build
+# 1) ios-test: Apple akkauntsiz ishlaydi. Simulator ilova + imzosiz arxiv beradi
+#    (iPhone'ga o'rnatib bo'lmaydi, faqat build to'g'riligini tekshiradi).
+# 2) ios-testflight: Apple Developer Program (yiliga $99) va App Store Connect
+#    API kaliti kerak. Imzolangan IPA yasab, TestFlight'ga yuboradi.
+workflows:
+  ios-test:
+    name: iOS test (imzosiz)
+    instance_type: mac_mini_m2
+    max_build_duration: 60
+    environment:
+      node: 22
+      xcode: latest
+    triggering:
+      events:
+        - push
+      branch_patterns:
+        - pattern: main
+    cache:
+      cache_paths:
+        - $HOME/.npm
+    scripts:
+      - name: npm o'rnatish
+        script: npm ci
+      - name: Web build va iOS sync
+        script: npm run ios:sync
+      - name: iOS konfiguratsiya testlari
+        script: npm run test:ios
+      - name: Simulator ilova
+        script: node scripts/ios/build.mjs simulator
+      - name: Imzosiz arxiv
+        script: VGP_IOS_UNSIGNED=1 node scripts/ios/build.mjs archive
+      - name: Natijalarni siqish
+        script: |
+          ditto -c -k --sequesterRsrc --keepParent build-ios/DerivedData/Build/Products/Debug-iphonesimulator/App.app build-ios/VektorGP-Simulator.zip
+          ditto -c -k --sequesterRsrc --keepParent build-ios/VektorGP.xcarchive build-ios/VektorGP-unsigned-archive.zip
+    artifacts:
+      - build-ios/VektorGP-Simulator.zip
+      - build-ios/VektorGP-unsigned-archive.zip
+
+  ios-testflight:
+    name: iOS TestFlight (imzolangan)
+    instance_type: mac_mini_m2
+    max_build_duration: 60
+    integrations:
+      # Codemagic > Team settings > Integrations > Developer Portal'da
+      # qo'shgan App Store Connect API kalitingiz nomi
+      app_store_connect: VektorGP ASC
+    environment:
+      node: 22
+      xcode: latest
+      ios_signing:
+        distribution_type: app_store
+        bundle_identifier: uz.vektorgp.game
+    scripts:
+      - name: npm o'rnatish
+        script: npm ci
+      - name: Web build va iOS sync
+        script: npm run ios:sync
+      - name: Imzolash profillarini qo'llash
+        script: xcode-project use-profiles
+      - name: Build raqamini oshirish
+        script: |
+          cd ios/App
+          agvtool new-version -all $(($BUILD_NUMBER + 1))
+      - name: IPA yasash
+        script: |
+          xcode-project build-ipa \
+            --project ios/App/App.xcodeproj \
+            --scheme App
+    artifacts:
+      - build/ios/ipa/*.ipa
+    publishing:
+      app_store_connect:
+        auth: integration
+        submit_to_testflight: true
