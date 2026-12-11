@@ -31,5 +31,5 @@ class SceneDelegate: UIResponder, UIWindowSceneDelegate {
 class GameViewController: CAPBridgeViewController {
     override var supportedInterfaceOrientations: UIInterfaceOrientationMask { .landscape }
     override var prefersStatusBarHidden: Bool { true }
-    override var prefersHomeIndicatorAutoHidden: Bool { true }
+    // prefersHomeIndicatorAutoHidden Capacitor 8'da `public` (open emas), uni override qilib bo'lmaydi.
 }
